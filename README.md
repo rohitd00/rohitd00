@@ -61,7 +61,7 @@ Your GitHub, Reddit, LeetCode and Codeforces history finally gets judged. Turns 
 
 <td align="center">
 
-<b><a href="https://github.com/rohitd00/rootmind">RootMind</a></b> · <i>in development</i> · <a href="https://rootmind.zeniths.space">live</a>
+<b><a href="https://github.com/rohitd00/rootmind-private">RootMind</a></b> · <i>in development</i> · <a href="https://rootmind.zeniths.space">live</a>
 
 <br>
 
